@@ -876,16 +876,14 @@
   <div class="header-divider"></div>
   <div class="header-title">Demand Activation Network · Credits Economy Framework</div>
   <nav>
-    <a href="#overview" class="active">Overview</a>
+    <a href="#overview">Overview</a>
     <a href="#three-biz">The Business</a>
-    <a href="#flow">Flow</a>
     <a href="#funding">Funding</a>
     <a href="#revenue">Revenue</a>
     <a href="#wallet">Wallet</a>
     <a href="#merchant">Merchant</a>
     <a href="#complete-journey">The Journey</a>
     <a href="#governance">Governance</a>
-    <a href="#complete-journey">Full Loop</a>
     <a href="#glossary">Glossary</a>
   </nav>
 </header>
@@ -1684,120 +1682,8 @@
 
   </div><!-- end journey-canvas -->
 
-  <!-- ── CREDIT STATE TIMELINE (linear, below circle) ── -->
-  <div class="credit-timeline">
-    <div class="ct-header">
-      <div class="ct-title">Credit State at Every Stage</div>
-      <div class="ct-sub">How the ledger changes through the complete journey</div>
-    </div>
-    <div class="ct-track">
-      <div class="ct-step">
-        <div class="ct-event" style="background:rgba(59,174,224,0.12);color:#3baee0;border-color:rgba(59,174,224,0.25)">ISSUE</div>
-        <div class="ct-arrow">→</div>
-        <div class="ct-info">
-          <div class="ct-stage">Member Joins</div>
-          <div class="ct-detail">UNALLOCATED → USER_WALLET<br>settlement: NOT_APPLICABLE</div>
-        </div>
-      </div>
-      <div class="ct-step">
-        <div class="ct-event" style="background:rgba(76,173,82,0.12);color:#4cad52;border-color:rgba(76,173,82,0.25)">ALLOCATE</div>
-        <div class="ct-arrow">→</div>
-        <div class="ct-info">
-          <div class="ct-stage">Supplier Campaign Matches</div>
-          <div class="ct-detail">SUPPLIER_POOL → USER_PLAN<br>settlement: PENDING</div>
-        </div>
-      </div>
-      <div class="ct-step">
-        <div class="ct-event" style="background:rgba(59,110,165,0.12);color:#3b6ea5;border-color:rgba(59,110,165,0.25)">RESERVE</div>
-        <div class="ct-arrow">→</div>
-        <div class="ct-info">
-          <div class="ct-stage">Journey Selected</div>
-          <div class="ct-detail">USER_WALLET → SELECTED_PLAN<br>settlement: PENDING</div>
-        </div>
-      </div>
-      <div class="ct-step">
-        <div class="ct-event" style="background:rgba(240,194,0,0.12);color:#c9a200;border-color:rgba(240,194,0,0.3)">APPLY</div>
-        <div class="ct-arrow">→</div>
-        <div class="ct-info">
-          <div class="ct-stage">Booking Confirmed</div>
-          <div class="ct-detail">SELECTED_PLAN → BOOKING<br>settlement: CONVERSION_CONFIRMED</div>
-        </div>
-      </div>
-      <div class="ct-step">
-        <div class="ct-event" style="background:rgba(214,62,26,0.1);color:#d63e1a;border-color:rgba(214,62,26,0.25)">APPLY</div>
-        <div class="ct-arrow">→</div>
-        <div class="ct-info">
-          <div class="ct-stage">In-Destination Spend</div>
-          <div class="ct-detail">WALLET → MERCHANT_TXN<br>ORN settles merchant in cash</div>
-        </div>
-      </div>
-      <div class="ct-step">
-        <div class="ct-event" style="background:rgba(26,39,68,0.08);color:#1a2744;border-color:rgba(26,39,68,0.18)">SETTLE</div>
-        <div class="ct-arrow">→</div>
-        <div class="ct-info">
-          <div class="ct-stage">Supplier Invoice Paid</div>
-          <div class="ct-detail">BOOKING → SETTLED_BUCKET<br>settlement: SETTLED · liability CLEARED</div>
-        </div>
-      </div>
-      <div class="ct-step">
-        <div class="ct-event" style="background:rgba(76,173,82,0.12);color:#4cad52;border-color:rgba(76,173,82,0.25)">ISSUE</div>
-        <div class="ct-arrow">→</div>
-        <div class="ct-info">
-          <div class="ct-stage">Cashback Earned</div>
-          <div class="ct-detail">UNALLOCATED → USER_WALLET<br>source: POST_BOOKING_ADJUSTMENT</div>
-        </div>
-      </div>
-      <div class="ct-step ct-step-last">
-        <div class="ct-event ct-loop" style="background:linear-gradient(135deg,rgba(59,174,224,0.15),rgba(76,173,82,0.15));color:#fff;border-color:rgba(255,255,255,0.15)">LOOP ↺</div>
-        <div class="ct-arrow">→</div>
-        <div class="ct-info">
-          <div class="ct-stage">Wallet Refills</div>
-          <div class="ct-detail">User re-enters discovery<br>Supplier re-funds next campaign</div>
-        </div>
-      </div>
-    </div>
-  </div>
-
   <!-- ── REVENUE CAPTURED PER STAGE ── -->
-  <div class="rev-per-stage">
-    <div class="rps-title">ORN Revenue Captured at Each Stage</div>
-    <div class="rps-grid">
-      <div class="rps-card">
-        <div class="rps-stage">Member Acquisition</div>
-        <div class="rps-earn">Low acquisition cost via associations</div>
-        <div class="rps-bar"><div class="rps-fill" style="width:30%;background:var(--sky)"></div></div>
-      </div>
-      <div class="rps-card">
-        <div class="rps-stage">Supplier Demand Activation Network Campaign</div>
-        <div class="rps-earn">Activation Fee (e.g. 5% of budget)</div>
-        <div class="rps-bar"><div class="rps-fill" style="width:55%;background:var(--blue-mid)"></div></div>
-      </div>
-      <div class="rps-card">
-        <div class="rps-stage">Booking Transaction</div>
-        <div class="rps-earn">Booking Take Rate (e.g. 12% gross)</div>
-        <div class="rps-bar"><div class="rps-fill" style="width:85%;background:var(--green)"></div></div>
-      </div>
-      <div class="rps-card">
-        <div class="rps-stage">Performance Conversion</div>
-        <div class="rps-earn">Performance Fee (cost per acquisition / % of credit)</div>
-        <div class="rps-bar"><div class="rps-fill" style="width:60%;background:var(--yellow)"></div></div>
-      </div>
-      <div class="rps-card">
-        <div class="rps-stage">In-Destination Commerce</div>
-        <div class="rps-earn">Merchant Commission + Settlement Spread</div>
-        <div class="rps-bar"><div class="rps-fill" style="width:45%;background:var(--red)"></div></div>
-      </div>
-      <div class="rps-card">
-        <div class="rps-stage">Destination / Marketing</div>
-        <div class="rps-earn">Marketing Budget Fee (e.g. 8% managed)</div>
-        <div class="rps-bar"><div class="rps-fill" style="width:50%;background:var(--blue-mid)"></div></div>
-      </div>
-    </div>
-    <div class="rps-formula">
-      <span>Total ORN Revenue per Member Trip =</span>
-      <strong>Activation + Take + Performance + Marketing + Merchant + Repeat</strong>
-    </div>
-  </div>
+  
 
 </div>
 <!-- END COMPLETE JOURNEY -->
